@@ -190,3 +190,7 @@ All-in-one chatbot client
 
 ### [one-api](https://github.com/songquanpeng/one-api?tab=readme-ov-file)
 ![alt text](image.png)
+
+
+### [ai-panel](https://github.com/ai-dashboad/ai-panel)
+开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT 协议）。兼容 OpenAI 与 Anthropic，支持跨协议转换、多上游密钥池与自动故障转移、按模型/分组/客户倍率计费与预付余额冻结结算，以及 RPM/TPM 限流，可用 Docker 一键部署。官网 https://ai.dtok.io ，文档 https://docs.ai.dtok.io ，免注册只读在线 Demo https://demo.ai.dtok.io （账号 demo / demo123）。
